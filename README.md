@@ -1,12 +1,16 @@
 Terraform Provider for PostgreSQL
 =================================
 
+> **Temporary fork.** This is a fork of [`cyrilgdn/terraform-provider-postgresql`](https://github.com/cyrilgdn/terraform-provider-postgresql) seeded at upstream `v1.26.0` with [PR #633 (`FOR TABLES IN SCHEMA` support for publications)](https://github.com/cyrilgdn/terraform-provider-postgresql/pull/633) cherry-picked on top. Maintained against the next-best alternatives in case upstream returns from inactivity.
+>
+> Once `cyrilgdn/terraform-provider-postgresql#633` merges, or a more actively-maintained fork emerges, callers should switch back.
+
 This provider allows to manage with Terraform [Postgresql](https://www.postgresql.org/) objects like databases, extensions, roles, etc.
 
-It's published on the [Terraform registry](https://registry.terraform.io/providers/cyrilgdn/postgresql/latest/docs).
+Upstream is published on the [Terraform registry](https://registry.terraform.io/providers/cyrilgdn/postgresql/latest/docs).
 It replaces https://github.com/hashicorp/terraform-provider-postgresql since Hashicorp stopped hosting community providers in favor of the Terraform registry.
 
-- Documentation: https://registry.terraform.io/providers/cyrilgdn/postgresql/latest/docs
+- Upstream documentation: https://registry.terraform.io/providers/cyrilgdn/postgresql/latest/docs
 
 Requirements
 ------------
